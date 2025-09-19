@@ -1,0 +1,30 @@
+# ads.txt file for DoodleBoard.com
+# This file is used to authorize digital sellers to sell inventory for the domain owner
+# For more information, visit: https://iabtechlab.com/ads-txt/
+
+# Google AdSense
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+
+# Google Ad Manager
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+
+# Amazon Associates
+amazon-adsystem.com, 0000-0000-0000, DIRECT, 0000000000000000
+
+# Media.net
+media.net, 000000000, DIRECT, 0000000000000000
+
+# PropellerAds
+propellerads.com, 0000000, DIRECT, 0000000000000000
+
+# AdThrive
+adthrive.com, 0000000, DIRECT, 0000000000000000
+
+# Mediavine
+mediavine.com, 0000000, DIRECT, 0000000000000000
+
+# Ezoic
+ezoic.com, 0000000, DIRECT, 0000000000000000
+
+# Note: Replace the placeholder values (0000000000000000) with your actual publisher IDs
+# when you sign up with these ad networks. This is a template file for compliance.

@@ -1,0 +1,34 @@
+# robots.txt for DoodleBoard.com
+# This file tells search engine crawlers which pages they can access
+
+User-agent: *
+Allow: /
+
+# Allow all search engines to index the main pages
+Allow: /index.html
+Allow: /privacy.html
+Allow: /faq.html
+
+# Allow access to static resources
+Allow: /style.css
+Allow: /script.js
+Allow: /ads.txt
+Allow: /sitemap.xml
+
+# Block access to admin or private areas (if any in the future)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+Disallow: /*.log$
+Disallow: /*.tmp$
+
+# Block access to development files
+Disallow: /dev/
+Disallow: /test/
+Disallow: /backup/
+
+# Sitemap location
+Sitemap: https://doodleboard.com/sitemap.xml
+
+# Crawl delay (optional - helps prevent server overload)
+Crawl-delay: 1

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DoodleBoard - Free Online Whiteboard for Drawing & Doodling</title>
+    <meta name="description" content="Create amazing doodles and drawings on our free online whiteboard. No registration required - start drawing instantly with our intuitive drawing tools.">
+    <meta name="keywords" content="online whiteboard, doodle, drawing, sketch, paint, free drawing tool, digital whiteboard, creative drawing">
+    <meta name="author" content="DoodleBoard">
+    <meta name="robots" content="index, follow">
+    
+    <!-- OpenGraph Meta Tags -->
+    <meta property="og:title" content="DoodleBoard - Free Online Whiteboard for Drawing & Doodling">
+    <meta property="og:description" content="Create amazing doodles and drawings on our free online whiteboard. No registration required - start drawing instantly.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://doodleboard.com">
+    <meta property="og:image" content="https://doodleboard.com/og-image.jpg">
+    <meta property="og:site_name" content="DoodleBoard">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="DoodleBoard - Free Online Whiteboard for Drawing & Doodling">
+    <meta name="twitter:description" content="Create amazing doodles and drawings on our free online whiteboard. No registration required - start drawing instantly.">
+    <meta name="twitter:image" content="https://doodleboard.com/og-image.jpg">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="canonical" href="https://doodleboard.com">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>🎨 DoodleBoard</h1>
+            </div>
+            <nav class="nav">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#privacy" class="nav-link">Privacy Policy</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sidebar Ad Space -->
+    <aside class="sidebar-ad">
+        <div class="ad-banner">
+            <div class="ad-placeholder">Ad Space</div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Top Banner Ad -->
+            <div class="top-banner-ad">
+                <div class="ad-banner">
+                    <div class="ad-placeholder">Banner Ad Space</div>
+                </div>
+            </div>
+
+            <!-- Whiteboard Section -->
+            <section id="home" class="whiteboard-section">
+                <div class="toolbar">
+                    <div class="tool-group">
+                        <button class="tool-btn active" data-tool="pen" title="Pen">✏️</button>
+                        <button class="tool-btn" data-tool="eraser" title="Eraser">🧹</button>
+                        <button class="tool-btn" data-tool="clear" title="Clear Board">🗑️</button>
+                    </div>
+                    
+                    <div class="tool-group">
+                        <label for="brush-size">Size:</label>
+                        <input type="range" id="brush-size" min="1" max="20" value="3" class="brush-size">
+                        <span class="size-display">3px</span>
+                    </div>
+                    
+                    <div class="tool-group">
+                        <label>Colors:</label>
+                        <div class="color-palette">
+                            <button class="color-btn active" data-color="#000000" style="background-color: #000000;" title="Black"></button>
+                            <button class="color-btn" data-color="#ff0000" style="background-color: #ff0000;" title="Red"></button>
+                            <button class="color-btn" data-color="#00ff00" style="background-color: #00ff00;" title="Green"></button>
+                            <button class="color-btn" data-color="#0000ff" style="background-color: #0000ff;" title="Blue"></button>
+                            <button class="color-btn" data-color="#ffff00" style="background-color: #ffff00;" title="Yellow"></button>
+                            <button class="color-btn" data-color="#ff00ff" style="background-color: #ff00ff;" title="Magenta"></button>
+                            <button class="color-btn" data-color="#00ffff" style="background-color: #00ffff;" title="Cyan"></button>
+                            <button class="color-btn" data-color="#ffa500" style="background-color: #ffa500;" title="Orange"></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="canvas-container">
+                    <canvas id="whiteboard" width="800" height="600"></canvas>
+                </div>
+            </section>
+
+            <!-- Sponsorship Ad Section -->
+            <section class="sponsorship-ad">
+                <div class="ad-banner">
+                    <div class="ad-placeholder">Sponsorship Ad Space</div>
+                </div>
+            </section>
+
+            <!-- FAQ Section -->
+            <section id="faq" class="content-section">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-content">
+                    <div class="faq-item">
+                        <h3>How do I use the whiteboard?</h3>
+                        <p>Simply click and drag your mouse or finger to draw on the canvas. Use the toolbar to change colors, brush size, or switch to the eraser tool.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Is my data saved?</h3>
+                        <p>No, all drawing is done locally in your browser. We don't collect or store any of your drawings or personal information.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Can I use this on mobile devices?</h3>
+                        <p>Yes! Our whiteboard works on desktop, tablet, and mobile devices with touch support.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Is this free to use?</h3>
+                        <p>Absolutely! DoodleBoard is completely free to use with no registration required.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Privacy Policy Section -->
+            <section id="privacy" class="content-section">
+                <h2>Privacy Policy</h2>
+                <div class="privacy-content">
+                    <p><strong>Last updated:</strong> [Current Date]</p>
+                    
+                    <h3>Information We Collect</h3>
+                    <p>DoodleBoard is designed to be completely private and secure. We do not collect, store, or transmit any personal information or drawing data. All drawing activities happen locally in your browser.</p>
+                    
+                    <h3>No Data Storage</h3>
+                    <p>Since DoodleBoard operates entirely client-side, your drawings are never sent to our servers. Everything you create stays on your device.</p>
+                    
+                    <h3>Cookies and Tracking</h3>
+                    <p>We may use basic analytics cookies to understand website usage, but these do not collect personal information or track your drawing activities.</p>
+                    
+                    <h3>Third-Party Services</h3>
+                    <p>Our website may display advertisements from third-party ad networks. These services have their own privacy policies and may use cookies for ad personalization.</p>
+                    
+                    <h3>Contact Us</h3>
+                    <p>If you have any questions about this Privacy Policy, please contact us through our website.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="#faq">FAQ</a>
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-copyright">
+                    <p>&copy; 2024 DoodleBoard. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
